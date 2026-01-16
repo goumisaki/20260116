@@ -1,0 +1,52 @@
+@charset "utf-8";
+
+#loading {
+  background: white;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  transform-origin: left top;
+}
+
+.loading-animation {
+  animation: slide 8s ease forwards;
+}
+
+@keyframes slide {
+  0% { scale: 1; }
+  100% { scale: 0 1; }
+}
+
+#star-container {
+  width: 100%;
+  height: 80vh;
+  position: relative;
+  background: radial-gradient(#fff, #000);
+}
+
+.svg-element {
+  position: absolute;
+  fill: #fd3;
+  animation: kirakira 2.5s forwards;
+}
+
+@keyframes kirakira {
+  0%, 100% {
+    opacity: 0;
+    scale: .5;
+  }
+  50% {
+    opacity: 1;
+    scale: var(--mid-scale);
+  }
+}
+
+/* 基本スタイル */
+body {
+  padding: 1rem;
+}
+p {
+  max-width: 600px;
+}
